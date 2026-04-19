@@ -1,0 +1,10 @@
+# Train/val/test sets as 1) dir: path/to/imgs
+path: C:\Users\13507\Desktop\yolov11-main\yolov11-main\datasets
+train: images/train # train images directory
+val: images/val # val images directory
+test: images/test # test images directory
+
+# Classes
+nc: 1
+names:
+  0: feiyan
